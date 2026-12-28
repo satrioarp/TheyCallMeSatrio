@@ -1,0 +1,165 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6629 >>
+stream
+0.060 0.090 0.160 rg
+BT /F2 19 Tf 46.00 795.89 Td (SATRIO ARIL PANGESTU) Tj ET
+0.300 0.340 0.400 rg
+BT /F1 10.5 Tf 46.00 780.89 Td (Full-Stack Developer & System Architect) Tj ET
+0.300 0.340 0.400 rg
+BT /F1 8.9 Tf 46.00 767.89 Td (Indonesia \(GMT+7\)  |  satriopangestu554@gmail.com  |  WA: +62 882-4269-1630  |  IG: @satrioarp) Tj ET
+0.060 0.090 0.160 RG
+1.5 w 46.00 760.89 m 549.28 760.89 l S
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 46.00 742.89 Td (PROFESSIONAL SUMMARY) Tj ET
+0.780 0.810 0.850 RG
+0.75 w 46.00 738.89 m 549.28 738.89 l S
+0.150 0.180 0.230 rg
+BT /F1 9.7 Tf 46.00 724.89 Td (Full-Stack Developer focused on shaping thoughtful web interfaces and scalable end-to-end systems. Experienced in) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.7 Tf 46.00 710.89 Td (engineering custom management platforms, e-government portals, and data-driven web applications. Combines) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.7 Tf 46.00 696.89 Td (clean database architecture, fast APIs, and AI-assisted development workflows \(Claude Code, Gemini\) for rapid) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.7 Tf 46.00 682.89 Td (prototyping and reliable delivery. Proficient in Microsoft Excel, Microsoft Word, PowerPoint, Google Sheets, Google) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.7 Tf 46.00 668.89 Td (Docs, and similar office productivity tools for data processing, administration, and project documentation. Open to) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.7 Tf 46.00 654.89 Td (full-time roles, internships, and freelance opportunities.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 46.00 626.89 Td (SKILLS) Tj ET
+0.780 0.810 0.850 RG
+0.75 w 46.00 622.89 m 549.28 622.89 l S
+0.070 0.090 0.150 rg
+BT /F2 9.2 Tf 46.00 608.89 Td (Frontend & UI:) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.2 Tf 178.00 608.89 Td (TypeScript, React, Next.js, JavaScript, Tailwind CSS, GSAP, Figma) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.2 Tf 46.00 595.39 Td (Backend & Database:) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.2 Tf 178.00 595.39 Td (Node.js, PostgreSQL, Supabase) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.2 Tf 46.00 581.89 Td (Deployment & Workflow:) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.2 Tf 178.00 581.89 Td (GitHub, Netlify, Vercel, AI-Assisted Development \(Claude Code, Gemini\)) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 9.2 Tf 46.00 568.39 Td (Office & Productivity:) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.2 Tf 178.00 568.39 Td (Microsoft Excel, Microsoft Word, PowerPoint, Google Sheets, Google Docs, and similar) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.2 Tf 178.00 556.19 Td (tools) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 46.00 529.69 Td (EXPERIENCE & SELECTED PROJECTS) Tj ET
+0.780 0.810 0.850 RG
+0.75 w 46.00 525.69 m 549.28 525.69 l S
+0.070 0.090 0.150 rg
+BT /F2 10.1 Tf 46.00 511.69 Td (Freelance Full-Stack Developer) Tj ET
+0.350 0.390 0.450 rg
+BT /F1 9.2 Tf 429.28 511.69 Td (Indonesia \(Remote\) | Present) Tj ET
+0.350 0.390 0.450 rg
+BT /F2 9.2 Tf 46.00 498.69 Td (Custom Web Applications & Information Systems) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 485.69 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 485.69 Td (Designed and built end-to-end web applications from UI architecture and database design to production) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 472.09 Td (deployment.) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 458.49 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 458.49 Td (Accelerated rapid prototyping and feature iteration using React, TypeScript, Tailwind CSS, and Supabase.) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 444.89 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 444.89 Td (Prepared technical documentation, system requirements, and project data reports using Word, Excel, and Google) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 431.29 Td (Workspace.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 10.1 Tf 46.00 412.69 Td (WargaLapor \(E-Gov\) - Public Complaint & Reporting System) Tj ET
+0.350 0.390 0.450 rg
+BT /F1 9.2 Tf 528.82 412.69 Td (2026) Tj ET
+0.350 0.390 0.450 rg
+BT /F2 9.2 Tf 46.00 399.69 Td (E-Government / Public Service | React, Tailwind CSS, JavaScript, Netlify) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 386.69 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 386.69 Td (Built a web-based public complaint and reporting portal to streamline citizen submissions and issue tracking.) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 373.09 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 373.09 Td (Designed a clean, accessible user interface deployed on Netlify \(https://tugas-egov-wargalapor.netlify.app/\).) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 10.1 Tf 46.00 354.49 Td (SIPKT Kapal Tongkang - Barge Monitoring & Logging System) Tj ET
+0.350 0.390 0.450 rg
+BT /F1 9.2 Tf 528.82 354.49 Td (2026) Tj ET
+0.350 0.390 0.450 rg
+BT /F2 9.2 Tf 46.00 341.49 Td (Maritime Monitoring System | React, Tailwind CSS, Supabase, JavaScript) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 328.49 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 328.49 Td (Developed a web-based information system for structured monitoring and logging of barge vessel activities.) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 314.89 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 314.89 Td (Integrated real-time data storage and management using Supabase \(https://sipkt-kapal-tongkang.netlify.app/\).) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 10.1 Tf 46.00 296.29 Td (Interactive Portfolio Website \(Portfolio V04\)) Tj ET
+0.350 0.390 0.450 rg
+BT /F1 9.2 Tf 528.82 296.29 Td (2026) Tj ET
+0.350 0.390 0.450 rg
+BT /F2 9.2 Tf 46.00 283.29 Td (Frontend & Motion Engineering | React, TypeScript, Tailwind CSS, GSAP) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 270.29 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 270.29 Td (Engineered an interactive portfolio website featuring GSAP scroll-driven transitions and editorial typography.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 46.00 242.69 Td (EDUCATION) Tj ET
+0.780 0.810 0.850 RG
+0.75 w 46.00 238.69 m 549.28 238.69 l S
+0.070 0.090 0.150 rg
+BT /F2 10.1 Tf 46.00 224.69 Td (Universitas Indo Global Mandiri) Tj ET
+0.350 0.390 0.450 rg
+BT /F2 9.2 Tf 46.00 211.69 Td (Bachelor of Information Systems \(S1 - Sistem Informasi\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 46.00 186.69 Td (LANGUAGES) Tj ET
+0.780 0.810 0.850 RG
+0.75 w 46.00 182.69 m 549.28 182.69 l S
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 168.69 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 168.69 Td (Indonesian - Native) Tj ET
+0.250 0.290 0.350 rg
+BT /F2 9.6 Tf 48.00 155.09 Td (-) Tj ET
+0.150 0.180 0.230 rg
+BT /F1 9.6 Tf 58.00 155.09 Td (English - Working & Technical Proficiency) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7137
+%%EOF
